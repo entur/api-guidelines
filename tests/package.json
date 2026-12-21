@@ -18,9 +18,9 @@
     "@stoplight/spectral-ruleset-bundler": "1.8.0",
     "@stoplight/spectral-runtime": "1.1.6",
     "@stoplight/types": "14.1.1",
-    "@types/node": "26.6.11",
-    "typescript": "7.0.2",
-    "vite": "8.4.2",
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
     "vitest": "5.1.2"
   }
 }
